@@ -1456,8 +1456,8 @@ packages:
   es-module-lexer@2.3.2:
     resolution: {integrity: sha512-poHGpORABojJJucnV9KbOavETW8lBVnphkW77ER5/BQ5Fz7oXSoCNek7IH3vR5nRjdsEz926ibFYX8KtLQmdyw==}
 
-  es-toolkit@1.50.0:
-    resolution: {integrity: sha512-OyZKhUVvEep9ITEiwHn8GKnMRQIVqoSIX7WnRbkWgJkllCujilqP2rD0u979tkl8wqyc8ICwlc1UBVv/Sl1G6w==}
+  es-toolkit@1.54.0:
+    resolution: {integrity: sha512-FJGi3boRWj37yPXkjLxSJnz0NZoDrBZbmWFz1EBu4bi57oeiOubUrucPwm4TEF4z5G4RIfD28utqMrXa/evTNQ==}
 
   esbuild@0.23.1:
     resolution: {integrity: sha512-VVNz/9Sa0bs5SELtn3f7qhJCDPCF5oMEl5cO9/SSinpE9hbPVvxbd572HH5AKiP7WD8INO53GgfDDhRjkylHEg==}
@@ -2955,7 +2955,7 @@ snapshots:
       '@storybook/svelte': 10.6.0(storybook@10.6.0(@types/react@18.3.5)(prettier@3.9.9)(react@19.2.8))(svelte@5.57.1(@typescript-eslint/types@8.70.1))
       '@sveltejs/vite-plugin-svelte': 7.3.1(svelte@5.57.1(@typescript-eslint/types@8.70.1))(vite@8.3.3(@types/node@26.6.3)(esbuild@0.28.2)(jiti@2.6.1)(tsx@4.19.2)(yaml@2.7.0))
       dedent: 1.7.2
-      es-toolkit: 1.50.0
+      es-toolkit: 1.54.0
       esrap: 1.4.9
       magic-string: 0.30.21
       storybook: 10.6.0(@types/react@18.3.5)(prettier@3.9.9)(react@19.2.8)
@@ -3535,7 +3535,7 @@ snapshots:
 
   es-module-lexer@2.3.2: {}
 
-  es-toolkit@1.50.0: {}
+  es-toolkit@1.54.0: {}
 
   esbuild@0.23.1:
     optionalDependencies:
